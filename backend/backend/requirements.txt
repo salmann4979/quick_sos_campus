@@ -4,3 +4,6 @@ sqlalchemy
 pydantic[email]
 python-dotenv
 psycopg2-binary
+PyJWT
+passlib[bcrypt]
+python-multipart
