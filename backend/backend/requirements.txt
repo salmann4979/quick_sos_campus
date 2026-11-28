@@ -1,16 +1,6 @@
 fastapi
 uvicorn
 sqlalchemy
-psycopg2-binary
-python-dotenv
-pydantic
-PyJWT
-pwdlib[argon2]
-cat > requirements.txt << 'EOF'
-fastapi
-uvicorn
-sqlalchemy
 pydantic[email]
 python-dotenv
 psycopg2-binary
-EOF
