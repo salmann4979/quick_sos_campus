@@ -5,5 +5,6 @@ pydantic[email]
 python-dotenv
 psycopg2-binary
 PyJWT
+pwdlib
 passlib[bcrypt]
 python-multipart
